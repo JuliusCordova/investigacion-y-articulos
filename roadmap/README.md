@@ -1,0 +1,18 @@
+# Hoja de ruta de investigación
+
+Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario ni avances inventados.
+
+| Prioridad | ID | Actividad | Estado | Condición de salida |
+|---|---|---|---|---|
+| P0 | INV-001 | Estado del arte inicial | Registrado | Afirmaciones y referencias trazables |
+| P0 | INV-001 | Protocolo y estructura de evidencias | Propuesto | Revisión, versión congelada y criterios fijados |
+| P1 | INV-001 | Revisar papers a texto completo, metodología y limitaciones | Pendiente | Matriz comparativa y notas por fuente |
+| P1 | INV-001 | Definir contratos, policy gate y ciclo de vida | Pendiente | Especificación y tests negativos |
+| P1 | INV-001 | Harness sintético, escenarios y evaluador | Pendiente | Dataset versionado y validación determinista |
+| P2 | INV-001 | Comparar patrones A–F | Pendiente | Ejecuciones reproducibles, costos aprobados y evidencias |
+| P2 | INV-001 | Síntesis y artículo técnico/ejecutivo | Pendiente | Texto revisado, fuentes y distinción entre resultados e hipótesis |
+
+## Líneas futuras (ideas, sin ID definitivo)
+Context engineering y Skills; Agent Contracts y PROXI; Agentic TRiSM; Agentic FinOps; data products para agentes; interoperabilidad MCP/A2A.
+
+No realizar pruebas con datos de clientes o infraestructura pagada sin aprobación explícita para esa ejecución.
