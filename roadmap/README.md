@@ -11,6 +11,10 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P1 | INV-001 | Harness sintético, escenarios y evaluador | Pendiente | Dataset versionado y validación determinista |
 | P2 | INV-001 | Comparar patrones A–F | Pendiente | Ejecuciones reproducibles, costos aprobados y evidencias |
 | P2 | INV-001 | Síntesis y artículo técnico/ejecutivo | Pendiente | Texto revisado, fuentes y distinción entre resultados e hipótesis |
+| P0 | INV-002 | Benchmark documental SDLC agéntico frente a Kiro | Registrado | Matriz, fuentes y límites trazables |
+| P1 | INV-002 | Congelar protocolo, dataset sintético y rúbrica | Pendiente | Casos, modelos, entorno y presupuesto aprobados |
+| P2 | INV-002 | Ejecutar piloto comparativo | Pendiente | Corridas, costos y resultados sanitizados; sin bypass de gates críticos |
+| P2 | INV-002 | Síntesis y artículo de Agentic SDLC | Pendiente | Resultados revisados y distinción entre observaciones e hipótesis |
 
 ## Radar de innovación y tendencias
 
