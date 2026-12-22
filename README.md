@@ -1,0 +1,31 @@
+# Investigación y artículos — Data & AI
+
+Repositorio público de investigación aplicada, experimentación reproducible y producción intelectual de Julio César Córdova Díaz.
+
+**Propósito:** convertir tendencias de Data & AI en preguntas investigables, diseños arquitectónicos, experimentos con evidencia y publicaciones técnicas o ejecutivas.
+
+## Índice
+
+| ID | Investigación | Estado | Enlaces |
+|---|---|---|---|
+| INV-001 | Arquitecturas agénticas adaptativas: subagentes dinámicos y skills | Investigación documental inicial; pruebas pendientes | [Investigación](investigaciones/agentic-ai/INV-001-arquitecturas-agenticas-adaptativas/README.md) · [Referencias](investigaciones/agentic-ai/INV-001-arquitecturas-agenticas-adaptativas/referencias.md) · [Protocolo experimental](experimentos/INV-001/protocolo.md) · [Evidencias](experimentos/INV-001/evidencias/README.md) |
+
+## Organización
+
+- `investigaciones/`: estado del arte, hipótesis, propuestas y bibliografía.
+- `experimentos/`: protocolos, código, configuraciones, mediciones y evidencias.
+- `articulos/`: borradores, revisiones y publicaciones (se crearán al producir contenido).
+- `recursos-visuales/`: diagramas y recursos originales (cuando corresponda).
+- `roadmap/`: cartera de investigaciones y próximos pasos.
+
+## Principios
+
+1. Diferenciar resultados externos, hipótesis propias, resultados experimentales y decisiones arquitectónicas.
+2. Registrar fuentes originales, su fecha y sus limitaciones.
+3. Versionar experimentos y conservar resultados negativos, incertidumbre y trazabilidad.
+4. No publicar secretos, datos personales, documentación confidencial de clientes o empleadores.
+5. No crear evidencias ficticias ni presentar un prototipo pendiente como implementado.
+
+Ver [AGENTS.md](AGENTS.md) para el mandato de trabajo y [hoja de ruta](roadmap/README.md) para las prioridades.
+
+Corte inicial: 2026-12-22 (America/Lima). Cada investigación mantiene su propio historial de cambios.
