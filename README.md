@@ -9,6 +9,7 @@ Repositorio público de investigación aplicada, experimentación reproducible y
 | ID | Investigación | Estado | Enlaces |
 |---|---|---|---|
 | INV-001 | Arquitecturas agénticas adaptativas: subagentes dinámicos y skills | Investigación documental inicial; pruebas pendientes | [Investigación](investigaciones/agentic-ai/INV-001-arquitecturas-agenticas-adaptativas/README.md) · [Referencias](investigaciones/agentic-ai/INV-001-arquitecturas-agenticas-adaptativas/referencias.md) · [Protocolo experimental](experimentos/INV-001/protocolo.md) · [Evidencias](experimentos/INV-001/evidencias/README.md) |
+| INV-002 | Benchmark de SDLC agéntico frente a Kiro | Investigación documental; protocolo propuesto; pruebas pendientes | [Benchmark y protocolo](investigaciones/agentic-ai/INV-002-benchmark-sdlc-agentico/README.md) |
 
 ## Organización
 
