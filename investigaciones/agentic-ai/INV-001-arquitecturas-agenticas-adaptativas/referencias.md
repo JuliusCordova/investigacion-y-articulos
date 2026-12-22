@@ -6,8 +6,8 @@ Corte: 2026-12-22. Fuentes localizadas en la investigación inicial. Las página
 |---|---|---|---|---|
 | R01 | [Anthropic, Building effective agents](https://www.anthropic.com/research/building-effective-agents) | Ingeniería, 2024 | Empezar por la solución simple; orquestador-trabajadores para subtareas no predefinidas. | Guía de proveedor, no benchmark universal. |
 | R02 | [Anthropic, How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system) | Ingeniería, 2025 | Generación paralela de subagentes, +90,2% relativo en evaluación interna, costos de tokens. | Evaluación interna de investigación; 15x tokens es contra chat convencional. |
-| R03 | [Google Research, Towards a science of scaling agent systems](https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/) | Investigación, 28-ene-2026 | 180 configuraciones; efectos distintos en tareas paralelas y secuenciales; selección de arquitectura 87% en tareas no vistas del estudio. | Cifras atribuibles a benchmarks y configuración estudiados. |
-| R04 | [Kim et al., Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296) | Preprint inicial, 2025 | Cinco arquitecturas, tres familias LLM y presupuestos estandarizados. | Revisar versión, método y datos completos. |
+| R03 | [Google Research, Towards a science of scaling agent systems](https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/) | Artículo de investigación, 28-ene-2026 | 180 configuraciones, cuatro benchmarks; mejora de coordinación centralizada en Finance-Agent; deterioro en tareas secuenciales. | Resumen histórico de evaluación anterior a v3; no mezclar métricas entre versiones. |
+| R04 | [Kim et al., Towards a Science of Scaling Agent Systems, v1](https://arxiv.org/abs/2512.08296v1) · [Texto completo v1](https://arxiv.org/html/2512.08296v1) | Preprint inicial, 9-dic-2025 | 180 configuraciones, cuatro benchmarks, cinco arquitecturas, tres familias LLM y presupuestos estandarizados. | Versión histórica preservada para trazabilidad; v3 es la referencia principal actual (R21). |
 | R05 | [Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills) | Ingeniería, 16-oct-2025 | Carga progresiva de capacidades. | No demuestra que los agentes múltiples sean innecesarios. |
 | R06 | [Anthropic, Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) | Ingeniería, 2025 | Aislamiento de ventanas de contexto mediante especialización. | Orientación técnica, condicionada a características de tarea. |
 | R07 | [AutoAgents: A Framework for Automatic Agent Generation](https://arxiv.org/abs/2309.17288) | Preprint inicial, 2023 | Generación de especialistas y formación de equipo. | Revisar método y comparadores. |
@@ -24,6 +24,7 @@ Corte: 2026-12-22. Fuentes localizadas en la investigación inicial. Las página
 | R18 | [Model Context Protocol, Introduction](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) | Documentación técnica | Interoperabilidad de herramientas y fuentes. | No es un orquestador ni mecanismo suficiente de autorización. |
 | R19 | [LangChain, Deep Agents](https://docs.langchain.com/oss/javascript/deepagents/overview) | Documentación técnica | Delegación a subagentes efímeros con aislamiento. | Verificar versión de librería y controles en runtime. |
 | R20 | [Microsoft Agent Framework, Magentic orchestration](https://learn.microsoft.com/en-us/agent-framework/workflows/orchestrations/magentic) | Documentación técnica | Coordinación según contexto y progreso. | No extrapolar a creación arbitraria de subagentes. |
+| R21 | [Kim et al., Towards a Science of Scaling Agent Systems, v3](https://arxiv.org/abs/2512.08296v3) · [Texto completo v3](https://arxiv.org/html/2512.08296v3) | Preprint revisado, 8-abr-2026; verificado 22-dic-2026 | 260 configuraciones, seis benchmarks, cinco arquitecturas y tres familias LLM; +80,8% en Finance-Agent (centralizado) y −70,0% en PlanCraft (independiente). 87% de selección correcta en configuraciones retenidas. | Comparación de topologías bajo condiciones controladas, no prueba causal de generación dinámica de subagentes. La validación de selección es dentro de dominio; no demuestra generalización universal. |
 
 ## Matriz de afirmaciones cuantitativas
 
@@ -31,9 +32,16 @@ Corte: 2026-12-22. Fuentes localizadas en la investigación inicial. Las página
 |---|---|---|
 | +90,2% de desempeño relativo | R02 | Sistema líder Opus 4 + Sonnet 4 workers vs. agente Opus 4 en evaluación interna de investigación. |
 | ~4x y ~15x tokens | R02 | Agentes y sistemas multiagente, respectivamente, vs. interacciones de chat. |
-| +80,9% rendimiento | R03 | Coordinación centralizada vs. agente único en Finance-Agent. |
-| −39% a −70% rendimiento | R03/R04 | Variantes multiagente vs. agente único en PlanCraft. |
-| 87% selección | R03 | Arquitectura identificada en tareas no vistas del estudio, no garantía de producción. |
+| 180 configuraciones / cuatro benchmarks | R03/R04 | Evaluación inicial (v1 y artículo de enero de 2026). |
+| +80,9% rendimiento | R03/R04 | Coordinación centralizada vs. agente único en Finance-Agent, versión inicial. |
+| 260 configuraciones / seis benchmarks | R21 | Evaluación ampliada (v3, 8-abr-2026): agrega SWE-bench Verified y Terminal-Bench. |
+| +80,8% rendimiento relativo | R21 | Coordinación centralizada vs. agente único en Finance-Agent; redondeo editorial +81%. |
+| −39% a −70% rendimiento | R21 | Variantes multiagente vs. agente único en PlanCraft; −70,0% es la variante independiente. |
+| 87% selección | R21 | Arquitectura de mayor rendimiento identificada en configuraciones retenidas en validación cruzada dentro del dominio, no garantía de producción ni generalización fuera de dominio. |
 | 14 modos de fallo | R11 | Taxonomía reportada en investigación MAST. |
 
 No se han obtenido estos números con pruebas propias. No comparar valores directamente entre estudios con tareas o métricas diferentes.
+
+## Historial de revisión
+
+- 2026-12-22: verificación de R04 (v1) y R21 (v3), incorporando versión explícita y diferencias sin sustituir ni combinar las cifras históricas. La v3 respalda la comunicación editorial redondeada +81% / −70%, no la eficacia de crear subagentes dinámicos en sí. La investigación experimental propia sigue pendiente.
