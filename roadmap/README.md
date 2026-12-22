@@ -12,6 +12,10 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P2 | INV-001 | Comparar patrones A–F | Pendiente | Ejecuciones reproducibles, costos aprobados y evidencias |
 | P2 | INV-001 | Síntesis y artículo técnico/ejecutivo | Pendiente | Texto revisado, fuentes y distinción entre resultados e hipótesis |
 
+## Radar de innovación y tendencias
+
+- [Radar 2027 — corte 2026-12-22](radar-2027-2026-12-22.md): RSI y gobierno de mejoras, AI Context Platforms, AI Agent Identity, Disposable Applications, World Models y modelos cuantitativos. Ideas candidatas y fuentes; sin experimentos ejecutados.
+
 ## Líneas futuras (ideas, sin ID definitivo)
 Context engineering y Skills; Agent Contracts y PROXI; Agentic TRiSM; Agentic FinOps; data products para agentes; interoperabilidad MCP/A2A.
 
