@@ -24,8 +24,9 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P2 | INV-003 | Post del video «El grafo solo no alcanza» | Borrador en revisión | Validación editorial y enlace real de publicación |
 | P2 | INV-003 | Artículo sobre contexto como activo empresarial | Pendiente | Evidencia y propuesta diferenciadas |
 | P0 | INV-004 | Estado del arte de AI Agent Identity, señales y arquitectura conceptual | Registrado | Fuentes, alcance, madurez y límites trazables |
-| P1 | INV-004 | Modelo de amenaza, contrato y ciclo de identidad efímera | Propuesto | Invariantes, boundaries de confianza, autorización y retiro verificable |
-| P1 | INV-004 | Microbenchmark local A0/A/B/C (24 fixtures, 288 corridas propuestas) | Protocolo propuesto | Dataset/oráculo y criterios congelados; evidencia de efectos y revocación |
+| P1 | INV-004 | Modelo de amenaza, contrato y ciclo de identidad efímera | Documentado (v0.2) | Invariantes, boundaries de confianza, autorización y retiro verificable |
+| P1 | INV-004 | Microbenchmark local A0/A/B/C (24 fixtures, 288 corridas) | Ejecutado en modelo simulado | Evidencia de efectos y cierre simulado; sin certificación de identidad |
+| P1 | INV-004 | Aislamiento real de procesos de laboratorio, pruebas de posesión con bibliotecas mantenidas y revocación activa | Pendiente | Protocolo preregistrado, fronteras y evidencia independiente de efectos |
 | P2 | INV-004 | Evaluación de interoperabilidad, SPIFFE, OAuth y plataformas cloud | Pendiente | Entorno y gasto aprobados; evidencias comparables y límites |
 | P2 | INV-004 | Artículo «Tu agente tiene contrato, pero ¿tiene identidad?» | Pendiente | Revisión técnica, resultados externos y propios claramente separados |
 
