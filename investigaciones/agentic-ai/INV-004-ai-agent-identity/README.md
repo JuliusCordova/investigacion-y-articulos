@@ -1,7 +1,7 @@
 # INV-004 — AI Agent Identity: identidad, autoridad y delegación efímera
 
 **Corte:** 2026-12-23 (America/Lima) · **Autor/línea:** Julio César Córdova Díaz — Data & AI  
-**Estado:** INVESTIGACIÓN documental inicial registrada; PROTOCOLO v0.1 propuesto, no ejecutado.  
+**Estado:** INVESTIGACIÓN documental ampliada; protocolo v0.2 y primera prueba funcional ejecutada en simulador local; interoperabilidad real pendiente.  
 **Origen:** radar 2027 y [INV-001: arquitecturas agénticas adaptativas](../INV-001-arquitecturas-agenticas-adaptativas/README.md). Complementa [INV-003: AI Context Platforms](../INV-003-ai-context-platforms/README.md).  
 **Pregunta editorial:** «Tu agente tiene contrato, pero ¿tiene identidad?»
 
@@ -132,4 +132,10 @@ Metadatos de control ilustrativos; no un JWT, API, esquema oficial ni artefacto 
 
 [Referencias y afirmaciones](referencias.md) · [Protocolo experimental](../../../experimentos/INV-004/protocolo.md) · [Registro de evidencias](../../../experimentos/INV-004/evidencias/README.md).
 
-**Estado real:** sin código de harness, sin ejecución de pruebas, sin deployment, sin validación de APIs comerciales ni conclusiones experimentales. No modificar otros repositorios. 
+## 7. Actualización: prueba funcional local (23-dic-2026)
+
+El [protocolo operativo v0.2](../../../experimentos/INV-004/protocolo-v0.2.md) incorpora AIMS (Internet-Draft del IETF, no estándar final), AuthZEN Authorization API 1.0 (final), COAZ-MCP (borrador de grupo), SPIRE y RFC 7662. Se documentan fronteras de confianza, fixtures y oráculo fijados antes del run.
+
+[Primer run INV004-LOCAL-20261223-001](../../../experimentos/INV-004/evidencias/INV004-LOCAL-20261223-001/README.md): 4 tratamientos × 24 casos × 3 repeticiones = 288 corridas reales de simulación local. A0: 48/54 efectos no autorizados, 18/18 legítimos. A, B y C: cada uno 0/54 efectos no autorizados, 18/18 legítimos, 72/72 coincidencias. C modela una identidad independiente pero no implementa atestación criptográfica; A/B/C comparten el mismo motor y runtime de confianza. El resultado apoya consistencia funcional del control externo en este modelo; no demuestra equivalencia de seguridad, eficacia comercial ni generalización. No hay prueba de aislamiento real, latencia de revocación distribuida o cloud.
+
+**Estado real:** harness y evidencia local registrados; sin infraestructura comercial ni consumo de LLM. Próximo paso: diseñar un segundo ensayo de fronteras reales de laboratorio y revocación activa, más revisión independiente. No modificar otros repositorios. 
