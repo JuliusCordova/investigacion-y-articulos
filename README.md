@@ -10,13 +10,13 @@ Repositorio público de investigación aplicada, experimentación reproducible y
 |---|---|---|---|
 | INV-001 | Arquitecturas agénticas adaptativas: subagentes dinámicos y skills | Investigación documental inicial; pruebas pendientes | [Investigación](investigaciones/agentic-ai/INV-001-arquitecturas-agenticas-adaptativas/README.md) · [Referencias](investigaciones/agentic-ai/INV-001-arquitecturas-agenticas-adaptativas/referencias.md) · [Protocolo experimental](experimentos/INV-001/protocolo.md) · [Evidencias](experimentos/INV-001/evidencias/README.md) |
 | INV-002 | Benchmark de SDLC agéntico frente a Kiro | Investigación documental; protocolo propuesto; pruebas pendientes | [Benchmark y protocolo](investigaciones/agentic-ai/INV-002-benchmark-sdlc-agentico/README.md) |
-| INV-003 | AI Context Platforms y gobierno del conocimiento empresarial | Investigación documental; arquitectura y protocolo propuestos; pruebas pendientes | [Investigación y protocolo](investigaciones/agentic-ai/INV-003-ai-context-platforms/README.md) |
+| INV-003 | AI Context Platforms y gobierno del conocimiento empresarial | Investigación documental ampliada (vigencia temporal); borrador editorial en revisión; pruebas pendientes | [Investigación y protocolo](investigaciones/agentic-ai/INV-003-ai-context-platforms/README.md) · [Post y revisión del carrusel](articulos/INV-003-el-contexto-tambien-vence/post-linkedin.md) |
 
 ## Organización
 
 - `investigaciones/`: estado del arte, hipótesis, propuestas y bibliografía.
 - `experimentos/`: protocolos, código, configuraciones, mediciones y evidencias.
-- `articulos/`: borradores, revisiones y publicaciones (se crearán al producir contenido).
+- `articulos/`: borradores, revisiones y publicaciones.
 - `recursos-visuales/`: diagramas y recursos originales (cuando corresponda).
 - `roadmap/`: cartera de investigaciones y próximos pasos.
 
