@@ -21,6 +21,7 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P1 | INV-003 | Revisar vigencia temporal y evidencias VersionRAG / Stale-Document Poisoning | Documentado; revisión integral pendiente | Fijar versiones, comprobar tablas del segundo preprint y explicitar límites |
 | P1 | INV-003 | Microbenchmark de 20 preguntas de vigencia, conflicto, evidencia y permisos | Protocolo propuesto | Dataset sintético, gold labels y gates congelados; sin ejecución |
 | P2 | INV-003 | Post «El contexto también vence» | Borrador en revisión | Corrección del carrusel y enlace real antes de marcar publicado |
+| P2 | INV-003 | Post del video «El grafo solo no alcanza» | Borrador en revisión | Validación editorial y enlace real de publicación |
 | P2 | INV-003 | Artículo sobre contexto como activo empresarial | Pendiente | Evidencia y propuesta diferenciadas |
 
 ## Radar de innovación y tendencias
