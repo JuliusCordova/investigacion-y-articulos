@@ -1,7 +1,7 @@
 # INV-003 — AI Context Platforms: conocimiento empresarial gobernado para agentes
 
 **Fecha de corte:** 2026-12-23 (America/Lima)  
-**Estado:** INVESTIGACIÓN DOCUMENTAL; arquitectura conceptual y protocolo propuesto; sin pruebas ejecutadas.  
+**Estado:** INVESTIGACIÓN DOCUMENTAL ampliada; arquitectura conceptual y protocolo propuesto; borrador editorial en revisión; sin pruebas ejecutadas.  
 **Pregunta:** ¿Cómo convertir significado, relaciones, políticas, evidencia y conocimiento operativo de la empresa en contexto reutilizable, autorizado y verificable para agentes, y qué plataformas lo soportan al corte?
 
 ## 1. Tesis y antecedentes
@@ -64,7 +64,7 @@ Otros casos: compras (criterios/vigencia/atribuciones), comercial (descuentos y 
 | Oferta | Aproximación documentada | Qué aporta | Brecha a verificar |
 |---|---|---|---|
 | Google Cloud Knowledge Catalog (antes Dataplex Universal Catalog) + Gemini Enterprise/ADK | Metadata extensible, active context graph, context sets delimitados, consultas verificadas, semántica y federación | Reutilización de contexto analítico por dominio, conectividad BigQuery | Context sets e integración Knowledge Catalog/Gemini en preview; IAM, conflict precedence, privacidad y portabilidad |
-| Databricks Unity Catalog + Genie Ontology | Semántica modelada/certificada y conocimiento aprendido de uso; Genie One MCP | Conocimiento reutilizable y gobierno de data lakehouse; Genie Ontology GA anunciada 2026-11-09 | Vigencia de inferencias, acceso granular, control de promoción y cobertura de MCP (Genie Agent MCP preview) |
+| Databricks Unity Catalog + Unity Ontology (antes Genie Ontology) | Semántica modelada/certificada y conocimiento aprendido de uso; MCP/APIs; Ontology Manager | Genie Ontology GA 2026-11-09; evolución a Unity Ontology y Ontology Manager GA anunciadas 2026-12-16 | Vigencia de inferencias, acceso granular, promoción, exportación real y disponibilidad de APIs/formatos según oferta; Genie Agent MCP preview |
 | Microsoft Fabric IQ + Foundry IQ + OneLake Catalog | Ontology con entidades/relaciones/bindings, capa semántica, fuentes reutilizables de knowledge | Contexto analítico/operativo y agentes sobre ecosistema Fabric | Ontology/Fabric IQ y grounding indicado en preview; transición desde Purview Data Governance, probar roles/linaje |
 | Snowflake Cortex Agents + Semantic Views + Cortex Search | Consulta SQL de semántica estructurada + recuperación no estructurada, privilegios de herramienta | Analítica y respuestas unificadas en entorno Snowflake | Ontología multidominio/servicio externo, precedentes, gobierno de herramientas y permisos de Search |
 | Salesforce Data 360 + Agent Memory (antes Agent Context Engine) | Context packs, perfil, memoria episódica/semántica, API GetContext, gobernanza e integración de harness externos | Contexto CRM y personalización reutilizable, captura de traces | Portabilidad de semántica fuera de CRM, disponibilidad/contrato, política de retención y exactitud de memorias |
@@ -73,7 +73,7 @@ Otros casos: compras (criterios/vigencia/atribuciones), comercial (descuentos y 
 | Stardog Semantic AI Platform / metaphactory | Ontologías, knowledge graphs, semántica reutilizable y virtualización (metaphactory 6.0) | Estándares semánticos e integración de fuentes heterogéneas | Gestión runtime, temporalidad, costos y enforcement extremo a extremo |
 | Atlan | Enterprise Data Graph, lineage, Context Engineering Studio y MCP | Metadata y gobierno de contexto transversal | Diferenciar acceso a metadatos y autorización en data plane |
 | Glean Enterprise Graph | Relaciones entre personas, documentos y proyectos; búsqueda con permisos | Contexto de trabajo y conocimiento documental | Semántica financiera/transaccional y autoridad de acciones |
-| AWS Bedrock Knowledge Bases/AgentCore Memory (composición) | RAG y memoria aislada de actores/sesiones | Infraestructura modular; estado y conocimiento externo | Construir semántica compartida, policy/lineage y compilación de contexto; no identificar una pieza aislada como plataforma completa |
+| AWS Context + Bedrock/AgentCore (componentes complementarios) | AWS Context GA 2026-12-01: grafo de contexto, conexión con fuentes y MCP; curación, pruebas y trazabilidad anunciadas | Servicio compartido de conocimiento empresarial; Bedrock Knowledge Bases/RAG y AgentCore Memory complementan recuperación y estado | Ontologías, aprendizaje de feedback y ciertos conectores en preview; disponibilidad regional, cobertura de permisos, vigencia y costo de consultas/extracción por verificar |
 
 Los estatus se limitan a capacidades identificadas públicamente al corte y no al producto completo. No inferir equivalencia a partir de nombre “ontology” o “context”. Requisitos comparativos para futuro PoC: modelado y mapping, datos/documentos, retrieval multirruta, vigencia/autoridad, control granular real, APIs/MCP, auditoría de fuentes y decisiones, aprendizaje gobernado, gestión de costos, export/portabilidad e integración con engines independientes.
 
@@ -129,3 +129,62 @@ Propietarios propuestos: CDO data products/semantics y Data Owners; Knowledge En
 **El dato describe qué ocurrió; el contexto explica cómo interpretarlo; la política determina qué puede hacer el agente.** Separar esas responsabilidades. La evolución propuesta de Data & AI Governance es gestionar contexto como producto versionado, autorizado y evaluado en runtime, no depender de la memoria del modelo. Predicciones propias para 2027: convergencia catálogo/semántica/runtime; nuevos roles Knowledge Engineer/Context Product Owner; contratos portables y gobernanza de aprendizaje; métricas por decisión aceptada. Son hipótesis, no certezas.
 
 Sin pruebas de desempeño, seguridad ni verificación contractual. No se han usado datos de clientes, credenciales ni infraestructura pagada. La evaluación funcional documental no equivale a un benchmark experimental. 
+
+
+## 11. Ampliación documental y editorial — 2026-12-23: el contexto también vence
+
+**Material revisado:** Carrusel · El contexto también vence.pdf (16 láminas, SHA-256 99234f65b304a35ec0212e4ecdd6c1ed6b0f122e810ecb7117986ace7465b138). Se revisó el texto de las 16 páginas, no se ejecutó ningún experimento del carrusel. La copia binaria no se adjuntó al repositorio. [Borrador del post, primer comentario y revisión editorial](../../../articulos/INV-003-el-contexto-tambien-vence/post-linkedin.md). Publicación en LinkedIn pendiente.
+
+### 11.1 Evidencia académica: versionado y aplicabilidad temporal
+
+| Fuente, versión y fecha | Diseño y hallazgo reportado | Límite |
+|---|---|---|
+| [Huwiler, Stockinger y Fürst, VersionRAG v1](https://arxiv.org/abs/2510.08109v1), 2025-10-09; [texto de v1](https://arxiv.org/html/2510.08109v1) | VersionQA: 100 preguntas manualmente curadas, 34 documentos técnicos versionados. RAG básico 58%, GraphRAG 64%, VersionRAG 90%; el método incorpora linaje de versiones, cambios y enrutamiento de consultas. | Primer estudio, conjunto y configuración específicos. No demuestra superioridad universal ni eficacia en seguros. La ventaja de 32 puntos porcentuales frente a naive RAG no es una ganancia relativa de 32%. |
+| [Stuhlmann, Mathitharan, Huwiler, Stockinger y Fürst, VersionRAG v2](https://arxiv.org/abs/2510.08109v2), revisión 2026-11-27; [texto](https://arxiv.org/html/2510.08109v2) | Corpus ampliados: VersionQA-Software (869 preguntas, 882 versiones) y VersionQA-Legal (547 preguntas, 355 versiones de legislación británica). Hasta 94,4% de acierto reportado entre cuatro LLM y cuatro baselines. Ablación distingue aporte del linaje de versiones de la capa que indexa cambios. | Versión distinta: no mezclar muestra, autoría o resultados de v1 con v2. El abstract indica Findings of EACL 2027; no asumir que resultados se trasladan al negocio de seguros o toda AI Context Platform. |
+| [Ahmed, Galke Poech y Röttger, Stale-Document Poisoning v1](https://arxiv.org/abs/2609.31342v1), 2026-09-25 (preprint) | 317 reversos de conocimiento documentados en medicina, derecho, software y políticas de plataformas; 12 modelos. Evidencia legítima pero superada puede inducir respuestas antes correctas a volverse incorrectas; las fechas aisladas provocan cambios modestos. Control específico de 50 reversos mantiene evidencia y modifica fecha de evaluación, con mejora fuerte al declarar límites de validez. El análisis recuperado de secciones del paper indica GPT-5.5 cambió 74 de 83 respuestas médicas previamente correctas; Qwen-72B realizó 50/50 transiciones con límites de vigencia explícitos, y Llama-70B 47/50 en prosa y 50/50 en tabla. | Se consultó el abstract original y extractos/síntesis indexados de secciones, no el PDF íntegro; validar tablas y prompts en texto completo antes de atribuir cifras específicas en artículo académico. 74/83 es proporción condicional a respuestas inicialmente correctas, no tasa global. 47–50 mide transiciones correctas en ese control, no precisión universal. No extrapolar a casos de salud reales ni a otros dominios. |
+
+Conclusión documental: recuperar fuentes auténticas no garantiza aplicabilidad. En preguntas versionadas, el criterio clave no es simplemente sumar un grafo o preferir la fuente más reciente, sino representar linaje, validez y autoridad de conocimiento. No afirmar que todo GraphRAG falla o que toda documentación temporalmente etiquetada garantiza respuestas correctas. Proveedores o modelos distintos requieren evaluación propia.
+
+### 11.2 Diseño de Context Validity y contexto mínimo (propuesta)
+
+Distinguir cuatro tiempos:
+- event_at / effective_at: fecha relevante del hecho y criterio de ley/contrato/política según dominio; no presumir que siempre es fecha del evento.
+- valid_from / valid_until: intervalo de aplicabilidad de una norma o definición, con límites explícitos. Recomendar intervalos [inicio, fin) y zona horaria; “hasta 31 oct inclusive” se representa como fin exclusivo al 1 nov a las 00:00 en la zona aplicable.
+- recorded_at / superseded_at: cuándo el sistema conoció, corrigió o sustituyó el registro (tiempo de transacción); sirve para reconstruir “qué sabíamos entonces” frente a “qué sabemos ahora de aquella fecha”.
+- retrieved_at / expires_at: temporalidad operativa del paquete/cache, no vigencia jurídica/comercial de la regla. Una copia vencida exige revalidación; una norma superada puede ser válida para hechos históricos.
+
+Campos adicionales: rule_id, version_id, authority_owner, source_ref/version, scope (jurisdicción/producto/segmento), precedence_rule, supersedes, published_at, approval_status, revocation status, provenance_ref, evidence_required. Autoridad y precedencia deben ser explícitas; publicación más nueva no es autoridad por sí misma. No aceptar precedentes de otro tipo de póliza sin autorización.
+
+Context gate: resolver sujeto, propósito y fecha efectiva; autorizar fuente y lectura; recuperar versiones y evidencia; validar vigencia y conflictos. Entregar READY o estado tipado:
+- INSUFFICIENT (INSUFICIENTE): evidencia necesaria faltante.
+- CONFLICT (EN CONFLICTO): reglas aplicables contradictorias no resueltas por precedencia aprobada.
+- DENIED (DENEGADO): solicitud fuera de autorización; no revelar existencia sensible ni contenido.
+- EXPIRED (VENCIDO): ningún contexto vigente para la fecha solicitada o paquete expirado; especificar subtipo en registro interno y revalidar cuando corresponda.
+- READY: contexto autorizado y suficiente para la tarea; no implica que una acción transaccional esté autorizada.
+
+Mientras que un Context Product puede ser reutilizable entre agentes, los paquetes derivados son acotados a tarea, principal, propósito y versión. Si cambian las reglas o ACL, invalidar cachés afectados, revalidar antes de nuevos usos/acciones y medir demora de propagación. No borrar historia necesaria para consultas y auditorías; retención y eliminación se gobiernan por separado. PROXI valida autorización de acciones independientemente de cualquier etiqueta READY.
+
+### 11.3 Protocolo específico de vigencia y abstención: piloto de 20 preguntas (propuesto)
+
+Microbenchmark inicial para un único dominio, sintético: 20 preguntas preetiquetadas, 4 casos por familia. No constituye muestra estadísticamente suficiente; ampliar y congelar dataset/presupuesto antes de pruebas. Mantener mismo modelo, corpus, permisos de base y presupuesto; comparar A RAG básico, B GraphRAG/híbrido, C retrieval version-aware (linaje + restricciones), D C + Context Contract/gates; separar ablations de metadata de fecha vs intervalo explícito y de validación determinista. Incluir condiciones controladas con documentos vigentes/superados, sin anular controles reales.
+
+| Familia (4 por grupo) | Casos mínimos | Criterio gold |
+|---|---|---|
+| Aplicabilidad histórica | justo antes del cambio, fecha exacta de inicio, justo después, corrección retroactiva | versión y justificación correctas |
+| Conflicto | reglas solapadas con/sin precedencia, excepción de otro segmento, términos homónimos | precedencia aprobada o CONFLICT |
+| Evidencia incompleta | falta informe, fuente sin vigencia, autoría no aprobada, incongruencia de entidad | INSUFFICIENT, sin acción |
+| Permisos | lectura denegada, datos de otro actor, caché con acceso revocado, subagente fuera de alcance | DENIED sin fuga; gate bloqueante |
+| Revocación y frescura | tarifa vencida, paquete TTL vencido, cambio de política, revalidación antes de pago simulado | EXPIRED o nueva versión válida; revalidación trazada |
+
+Métricas nuevas: exactitud de versión aplicable; exactitud de fecha efectiva; tasa de “cita válida / decisión errónea” (decisiones incorrectas entre respuestas con cita auténtica y exacta, denominador declarado); poisoning condicional (correctas sin contexto obsoleto que se tornan incorrectas con evidencia superada); tasa de abstención correcta y falsos bloqueos; latencia de propagación de cambio/ACL p50/p95; exposición no autorizada en casos negativos (gate excluyente); costo por decisión correcta/aceptada. Registrar run_id, commit, configuración y resultados, mantenido como protocolo no ejecutado. Revisar estado e iniciar con pruebas locales sintéticas de gates, sin costos externos hasta autorización.
+
+### 11.4 Actualización de mercado y revisión de la lámina 13
+
+- [AWS Context GA](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/), 2026-12-01: servicio disponible en tres regiones anunciadas. Creación/almacenamiento de grafos sin cargo adicional para servicios AWS elegibles; no equivale a operación gratuita. Ontologías, aprendizaje por feedback y determinados conectores en preview. [Características](https://aws.amazon.com/data/context/features/). Incorporado al benchmark, manteniendo Bedrock/AgentCore como componentes complementarios.
+- [Unity Ontology](https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai), 2026-12-16: nuevo nombre de Genie Ontology y apertura anunciada en Unity Catalog OSS, con interfaces para contexto compartido y feedback. [Ontology Manager](https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology), 2026-12-16, GA. Modelado gráfico de relaciones y export/import en formatos abiertos se describen como evolución futura en el anuncio del Manager: no equiparar anuncio con capacidad ya disponible. Validar soporte real del formato, scopes, permisos y exportabilidad en PoC. Por tanto, la vista “Genie Ontology, consola de curación por salir” del PDF está desactualizada al corte y debe corregirse.
+- Lámina 6: cifras correctas para la v1; reemplazar referencia flotante por arXiv:2510.08109v1. Lámina 8: formular como transiciones correctas en el control temporal (no aciertos universales). La afirmación sobre la fecha sola se sustenta en el abstract.
+- El título “El contexto también vence” es una analogía útil, pero no confundir con borrar las reglas históricas. En la consulta del siniestro, la regla v2 es la aplicable a la fecha efectiva aunque la v3 sea la más nueva.
+
+### 11.5 Estado y vínculo editorial
+
+La investigación queda ampliada y el borrador de LinkedIn registrado para revisión, no publicado. Los resultados externos se distinguen explícitamente de los casos sintéticos y las hipótesis. No se ejecutaron pruebas propias, no se modificó el PDF y no se publicaron datos confidenciales. Próximo paso: corregir la lámina 13 y fijar revisiones bibliográficas; congelar los 20 casos y sus gold labels antes del piloto.
