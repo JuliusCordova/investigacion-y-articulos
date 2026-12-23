@@ -18,6 +18,9 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P0 | INV-003 | Estado del arte de AI Context Platforms | Registrado | Definiciones, señales de mercado y fuentes trazables |
 | P1 | INV-003 | Diseñar ontología mínima, context contract y corpus sintético | Pendiente | Artefactos versionados, pruebas de acceso/vigencia y criterios |
 | P2 | INV-003 | Comparar RAG, GraphRAG y plataforma de contexto | Pendiente | Presupuesto aprobado, corridas reproducibles y medición |
+| P1 | INV-003 | Revisar vigencia temporal y evidencias VersionRAG / Stale-Document Poisoning | Documentado; revisión integral pendiente | Fijar versiones, comprobar tablas del segundo preprint y explicitar límites |
+| P1 | INV-003 | Microbenchmark de 20 preguntas de vigencia, conflicto, evidencia y permisos | Protocolo propuesto | Dataset sintético, gold labels y gates congelados; sin ejecución |
+| P2 | INV-003 | Post «El contexto también vence» | Borrador en revisión | Corrección del carrusel y enlace real antes de marcar publicado |
 | P2 | INV-003 | Artículo sobre contexto como activo empresarial | Pendiente | Evidencia y propuesta diferenciadas |
 
 ## Radar de innovación y tendencias
