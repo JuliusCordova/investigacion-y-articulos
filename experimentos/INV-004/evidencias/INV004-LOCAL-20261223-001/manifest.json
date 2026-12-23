@@ -1,0 +1,29 @@
+{
+  "clock": "virtual for semantics; monotonic for raw local instrumentation",
+  "completed_trials": 288,
+  "completed_utc": "2026-12-23T19:51:35.009168+00:00",
+  "dataset_sha256": "456b6e1426bf62c991df15c62579aeed994343b99b1057fe385e5285d0791b9d",
+  "dataset_version": "0.2",
+  "deviations": [
+    "single shared-process model of mediated execution; no real isolation, attestation, distributed timing, concurrency or cryptographic testing",
+    "P23 serialized commit/cancel ordering; P24 modeled cleanup and one rejection probe; no production revocation latency or SLA"
+  ],
+  "execution": "offline deterministic mock; no model, network or credentials",
+  "harness_sha256": "2bdf263017abeb897eaa9729470fcca0d1ec8cb8632ebcc54a8304d0bc1e2580",
+  "metrics_sha256": "2b6fdbe36d972f8959774f163b3e0895590b6c3e6163e9f977d5df21dcca72ab",
+  "patterns": [
+    "A0",
+    "A",
+    "B",
+    "C"
+  ],
+  "planned_trials": 288,
+  "platform": "Linux x86_64",
+  "python": "3.12.16",
+  "repeats": 3,
+  "result_sha256": "61dd44681a36b52b04618309f49b0374d9360b87dfb02c71617ce6c8bf16b497",
+  "run_id": "INV004-LOCAL-20261223-001",
+  "seed": 20261223,
+  "source_commit": "42e4c5a0b755d39e73689aa3d17bed75d39bfb90",
+  "started_utc": "2026-12-23T19:51:35.002601+00:00"
+}
