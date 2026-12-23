@@ -15,6 +15,10 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P1 | INV-002 | Congelar protocolo, dataset sintético y rúbrica | Pendiente | Casos, modelos, entorno y presupuesto aprobados |
 | P2 | INV-002 | Ejecutar piloto comparativo | Pendiente | Corridas, costos y resultados sanitizados; sin bypass de gates críticos |
 | P2 | INV-002 | Síntesis y artículo de Agentic SDLC | Pendiente | Resultados revisados y distinción entre observaciones e hipótesis |
+| P0 | INV-003 | Estado del arte de AI Context Platforms | Registrado | Definiciones, señales de mercado y fuentes trazables |
+| P1 | INV-003 | Diseñar ontología mínima, context contract y corpus sintético | Pendiente | Artefactos versionados, pruebas de acceso/vigencia y criterios |
+| P2 | INV-003 | Comparar RAG, GraphRAG y plataforma de contexto | Pendiente | Presupuesto aprobado, corridas reproducibles y medición |
+| P2 | INV-003 | Artículo sobre contexto como activo empresarial | Pendiente | Evidencia y propuesta diferenciadas |
 
 ## Radar de innovación y tendencias
 
