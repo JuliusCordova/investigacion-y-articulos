@@ -22,7 +22,8 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P1 | INV-003 | Microbenchmark de 20 preguntas de vigencia, conflicto, evidencia y permisos | Protocolo propuesto | Dataset sintético, gold labels y gates congelados; sin ejecución |
 | P2 | INV-003 | Post «El contexto también vence» | Borrador en revisión | Corrección del carrusel y enlace real antes de marcar publicado |
 | P2 | INV-003 | Post del video «El grafo solo no alcanza» | Borrador en revisión | Validación editorial y enlace real de publicación |
-| P2 | INV-003 | Artículo sobre contexto como activo empresarial | Pendiente | Evidencia y propuesta diferenciadas | | Estado del arte de AI Agent Identity, señales y arquitectura conceptual | Registrado | Fuentes, alcance, madurez y límites trazables |
+| P2 | INV-003 | Artículo sobre contexto como activo empresarial | Pendiente | Evidencia y propuesta diferenciadas |
+| P0 | INV-004 | Estado del arte de AI Agent Identity, señales y arquitectura conceptual | Registrado | Fuentes, alcance, madurez y límites trazables |
 | P1 | INV-004 | Modelo de amenaza, contrato y ciclo de identidad efímera | Propuesto | Invariantes, boundaries de confianza, autorización y retiro verificable |
 | P1 | INV-004 | Microbenchmark local A0/A/B/C (24 fixtures, 288 corridas propuestas) | Protocolo propuesto | Dataset/oráculo y criterios congelados; evidencia de efectos y revocación |
 | P2 | INV-004 | Evaluación de interoperabilidad, SPIFFE, OAuth y plataformas cloud | Pendiente | Entorno y gasto aprobados; evidencias comparables y límites |
