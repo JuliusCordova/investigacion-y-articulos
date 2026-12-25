@@ -29,6 +29,7 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P1 | INV-004 | Aislamiento real de procesos de laboratorio, pruebas de posesión con bibliotecas mantenidas y revocación activa | Pendiente | Protocolo preregistrado, fronteras y evidencia independiente de efectos |
 | P2 | INV-004 | Evaluación de interoperabilidad, SPIFFE, OAuth y plataformas cloud | Pendiente | Entorno y gasto aprobados; evidencias comparables y límites |
 | P2 | INV-004 | Artículo «Tu agente tiene contrato, pero ¿tiene identidad?» | Pendiente | Revisión técnica, resultados externos y propios claramente separados |
+| P2 | INV-004 | Post «El agente se apagó. Su acceso, no.» | Borrador en revisión | Validación final del carrusel y enlace real de publicación |
 
 ## Radar de innovación y tendencias
 
