@@ -1,0 +1,36 @@
+{
+  "run_id": "INV005-MICRO-20261229-001",
+  "utc": "2026-12-29T22:36:59Z",
+  "source_commit": "3fdbf7041db7e1a509adfb7806560bd2f767cab6",
+  "source": "experimentos/INV-005/microdemo-banca/demo.py",
+  "execution": "python demo.py",
+  "python": "3.12.16",
+  "exit_code": 0,
+  "model": null,
+  "llm_calls": 0,
+  "scope": "un caso sintético; comparación determinista de suficiencia, no benchmark LLM",
+  "seed": null,
+  "config": {
+    "limit_documents": 5,
+    "variants": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "case": "BAN-D01 microdemo"
+  },
+  "sha256": {
+    "demo_py": "ab1e9015fd0cd35d608b664f6d75a847fc61c2c8d61f34702d2828774d88cf61",
+    "protocol_readme": "1f3b29d2d33965e74a62332bb5dd7c8c4d0066a3c231158ebe7b38e134328c2d",
+    "result_json": "038e974d86a26961615205cf5a51c46eb393810776b005e8c44a910bdd5f0910"
+  },
+  "controls_passed": 9,
+  "controls_total": 9,
+  "limits": [
+    "La fuente del fixture y oráculo es código sintético; caso elegido para mostrar una limitación de recuperación léxica.",
+    "Mismo número de documentos, no control de tokens; no mide desempeño generativo.",
+    "Los prompts no se ejecutan, sólo se registra su composición; no permite estimar efecto de prompts ni interacción.",
+    "Sin efecto externo; reembolso_permitido es constante, no prueba de autorización real."
+  ]
+}
