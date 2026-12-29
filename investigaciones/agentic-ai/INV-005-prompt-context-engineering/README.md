@@ -2,14 +2,14 @@
 
 **Fecha de inicio:** 2026-12-29 (America/Lima)  
 **Autor/línea:** Julio César Córdova Díaz — Data, AI & Agentic Transformation  
-**Estado:** investigación documental ampliada; protocolo v0.1 propuesto; sin pruebas ejecutadas.  
+**Estado:** investigación documental ampliada; protocolo bancario v0.2 propuesto; sin pruebas ejecutadas.  
 **Antecedentes:** artículo propio «Prompt Engineering fue el inicio. Context Engineering puede definir quién escala la IA de verdad» (4-sep-2026); [INV-003 AI Context Platforms](../INV-003-ai-context-platforms/README.md); [subestudio INV-003A](../INV-003-ai-context-platforms/prompt-vs-context-engineering.md), cuyo diseño se formaliza aquí sin eliminar su registro histórico.
 
 ## 1. Resumen ejecutivo
 
 Un buen prompt indica el objetivo, las restricciones de comportamiento y la forma de responder. Context engineering diseña la selección, composición, renovación y evaluación de la información que un modelo recibe en cada llamada, incluyendo las instrucciones. Ambos son complementarios. La tesis no implica que todo fallo de un LLM se resuelva con contexto, ni que la superioridad de una arquitectura esté comprobada.
 
-**Pregunta central:** ¿en qué tareas mejora principalmente la instrucción, en cuáles mejora principalmente el contexto, cuándo ambos factores interactúan y cuál es su impacto sobre calidad, costo y seguridad?
+**Pregunta central:** ¿en qué tareas de investigación de reclamos por cargos de tarjeta mejora principalmente la instrucción, en cuáles mejora principalmente el contexto, cuándo ambos factores interactúan y cuál es su impacto sobre calidad, costo y seguridad?
 
 **Diferencia con INV-003:** INV-003 estudia plataformas empresariales de contexto, semántica, vigencia, gobierno y mercado; INV-005 estudia diseño y evaluación de instrucciones y ensamblado de información por inferencia. Context Platform es infraestructura habilitadora, no sinónimo de Context Engineering. El análisis de plataformas sigue en INV-003.
 
@@ -59,15 +59,15 @@ flowchart TD
 
 Separar un **Prompt Template** versionado (instrucciones, ejemplos y esquema esperado) de un **Context Pack** por paso de ejecución (fuentes, fecha efectiva, TTL, procedencia, evidencias y conflictos). El compiler selecciona información mínima suficiente y conserva referencias; no convierte documentos en instrucciones ni introduce privilegios. PROXI y el recurso aplican mínimo privilegio, validación de autorización y aprobaciones; ningún prompt ni contexto puede ampliar la concesión del agente. Una salida verificable requiere evaluar el contenido y no solo el formato.
 
-## 5. Ejemplo sintético: siniestros
+## 5. Caso aplicado: banco — investigación de reclamos por cargos con tarjeta
 
-El siniestro ocurre 15 de octubre; existe póliza, dos versiones de reglas (una nueva desde 1 de noviembre) y no hay informe pericial.
+Cliente ficticio reclama dos cargos de S/ 180 por una sola compra. El agente debe distinguir autorización, captura, asiento contabilizado, reverso, orden y política vigente según el snapshot y las reglas sintéticas. El ejemplo incluye dos débitos por S/ 180 vinculados a una sola orden, sin reverso acreditado en el snapshot completo; la clasificación esperada es **probable duplicidad**, diferencia aparente S/ 180 y derivación a revisión humana. No ejecuta reembolso, no decide fraude ni modifica datos.
 
-- Un prompt refinado clarifica la fecha del hecho, el criterio de cobertura, la necesidad de citar la versión y el comportamiento ante ausencia.
-- Un paquete de contexto curado recupera la regla aplicable, póliza y estado de evidencia con procedencia; evita seleccionar una versión posterior porque es la más reciente.
-- Juntos permiten aspirar a una recomendación de revisión fundada; no prometen que un LLM razone correctamente ni autorizan pago. El ejemplo no fue ejecutado.
+- Prompt Engineering: instrucciones explícitas para verificar estados, relaciones, evidencia faltante, fechas, citas y abstención.
+- Context Engineering: ensamblar datos autorizados, relaciones, estado al corte, fuentes con procedencia y política válida para el caso; no inventar un monto o un vínculo ausente.
+- PROXI / agente con contrato: acceso solo lectura por caso y propósito, denegación de operaciones de devolución o modificación independientemente de la salida del modelo.
 
-Aplicaciones: compras (cotizaciones comparables, contrato y aprobación), data governance (significado y owner), analítica (métrica semántica certificada), SDLC (ADRs, contratos y pruebas), agentes dinámicos (memoria y traspaso de evidencia). Usar datos ficticios.
+Cuatro variantes factoriales; 24 escenarios candidatos exclusivamente bancarios (6 por familia: evidencia suficiente, semántica, vigencia/conflicto y faltantes/abstención). El caso, matrices, registros ficticios y métricas se detallan en [caso bancario aplicado](caso-bancario-reclamos-tarjeta.md). No constituye evidencia experimental, política de banco real ni regla legal. El ejemplo anterior de seguros queda preservado en INV-003A y el historial de Git.
 
 ## 6. Hipótesis de investigación
 
@@ -80,10 +80,10 @@ Aplicaciones: compras (cotizaciones comparables, contrato y aprobación), data g
 
 ## 7. Plan de trabajo
 
-1. Fijar corpus y oráculo sintéticos; implementar compiler local, pruebas de selección, procedencia, vigencia y minimización sin LLM.
+1. Fijar corpus y oráculo sintéticos bancarios; implementar compiler local, pruebas de selección, procedencia, vigencia y minimización sin LLM.
 2. Comparar 4 variantes en factorial 2×2: 24 casos × 3 repeticiones × 4 = 288 solicitudes propuestas por modelo, bajo presupuesto aprobado.
 3. Extender a compaction, memory y handoff en sesiones largas como una segunda fase con protocolo independiente.
 4. Comparar optimización manual de prompts y un optimizador (DSPy/GEPA) con conjunto de desarrollo y evaluación separados, trazabilidad de cambios y presupuesto aprobado.
-5. Síntesis y artículo: «El mejor prompt no salva al peor contexto: la falsa dicotomía entre Prompt Engineering y Context Engineering».
+5. Síntesis y artículo: «El mejor prompt no salva al peor contexto: lo que un reclamo bancario nos enseña sobre agentes de IA».
 
 [Protocolo experimental](../../../experimentos/INV-005/protocolo.md) · [Registro de evidencias](../../../experimentos/INV-005/evidencias/README.md). No hay pruebas propias ni infraestructura desplegada. No se asume una recomendación universal ni un ganador.
