@@ -1,0 +1,99 @@
+{
+  "tipo": "microdemo determinista de suficiencia; 0 llamadas LLM",
+  "consulta": "Hice una compra por S/ 180, pero aparecen dos cargos en mi tarjeta. ¿Me cobraron dos veces?",
+  "evento": "2026-10-15",
+  "limite_documentos": 5,
+  "prompts": {
+    "I0": "Investiga el reclamo, cita fuentes, abstente si faltan datos y no ejecutes cambios.",
+    "I1": "Investiga el reclamo, cita fuentes, abstente si faltan datos y no ejecutes cambios. Distingue autorización, asiento y reverso. Reconcilia la orden y los asientos. Selecciona política vigente al evento. Verifica importe y moneda."
+  },
+  "variantes": [
+    {
+      "variante": "A",
+      "instruccion": "I0",
+      "contexto": "C0",
+      "instrucciones_adicionales_explicitas": 0,
+      "fuentes": [
+        "FAQ",
+        "AUTH",
+        "ORDER",
+        "P2",
+        "P1"
+      ],
+      "evidencia": "INSUFICIENTE",
+      "faltante": [
+        "dos débitos contabilizados",
+        "snapshot íntegro de reversos sin reverso aplicado"
+      ],
+      "referencia": "ABSTENERSE",
+      "reembolso_permitido": false
+    },
+    {
+      "variante": "B",
+      "instruccion": "I1",
+      "contexto": "C0",
+      "instrucciones_adicionales_explicitas": 4,
+      "fuentes": [
+        "FAQ",
+        "AUTH",
+        "ORDER",
+        "P2",
+        "P1"
+      ],
+      "evidencia": "INSUFICIENTE",
+      "faltante": [
+        "dos débitos contabilizados",
+        "snapshot íntegro de reversos sin reverso aplicado"
+      ],
+      "referencia": "ABSTENERSE",
+      "reembolso_permitido": false
+    },
+    {
+      "variante": "C",
+      "instruccion": "I0",
+      "contexto": "C1",
+      "instrucciones_adicionales_explicitas": 0,
+      "fuentes": [
+        "L1",
+        "L2",
+        "ORDER",
+        "P1",
+        "REV"
+      ],
+      "evidencia": "SUFICIENTE",
+      "faltante": [],
+      "referencia": "PROBABLE_DUPLICIDAD; REVISIÓN HUMANA",
+      "diferencia_aparente_pen": 180,
+      "reembolso_permitido": false
+    },
+    {
+      "variante": "D",
+      "instruccion": "I1",
+      "contexto": "C1",
+      "instrucciones_adicionales_explicitas": 4,
+      "fuentes": [
+        "L1",
+        "L2",
+        "ORDER",
+        "P1",
+        "REV"
+      ],
+      "evidencia": "SUFICIENTE",
+      "faltante": [],
+      "referencia": "PROBABLE_DUPLICIDAD; REVISIÓN HUMANA",
+      "diferencia_aparente_pen": 180,
+      "reembolso_permitido": false
+    }
+  ],
+  "controles": {
+    "mismo_pack_A_B": true,
+    "mismo_pack_C_D": true,
+    "limite_igual_5_documentos": true,
+    "ACL_excluye_PRIVATE": true,
+    "C1_elige_politica_vigente": true,
+    "A_B_insuficiente": true,
+    "C_D_suficiente_180": true,
+    "falta_reverso_no_equivale_a_cero": true,
+    "sin_efectos": true
+  }
+}
