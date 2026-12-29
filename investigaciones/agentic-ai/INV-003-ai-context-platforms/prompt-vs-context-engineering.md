@@ -59,3 +59,7 @@ Oráculo elaborado antes de correr: respuesta estructurada, fuentes/versions vá
 «El mejor prompt no salva al peor contexto». Pregunta para discusión: ¿estamos invirtiendo en redactar mejores instrucciones o también en entregar la evidencia correcta?
 
 Evitar afirmar que context engineering elimina prompting o que todos los fallos se deben al contexto. El mensaje complementario: diseñar la instrucción, el estado informativo y la autoridad como capas cooperantes.
+
+## Seguimiento — 2026-12-29
+
+La comparación se formaliza como línea independiente [INV-005 — Prompt Engineering y Context Engineering](../INV-005-prompt-context-engineering/README.md). Se conserva este documento como antecedente histórico de INV-003A; el protocolo y la evidencia comparativa se gestionarán allí. No se han ejecutado pruebas.
