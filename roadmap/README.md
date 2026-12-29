@@ -35,9 +35,11 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P0 | INV-005 | Estado del arte y delimitación Prompt Engineering / Context Engineering | Registrado | [Investigación](../investigaciones/agentic-ai/INV-005-prompt-context-engineering/README.md) y referencias trazables |
 | P0 | INV-005 | [Caso bancario aplicado: investigación de reclamos por cargos de tarjeta](../investigaciones/agentic-ai/INV-005-prompt-context-engineering/caso-bancario-reclamos-tarjeta.md) y 24 escenarios candidatos | Documentado; no ejecutado | Caso sintético, límites, datos y política ficticia, protocolo v0.2 |
 | P0 | INV-005 | Microdemostración offline de suficiencia del contexto ([evidencia](../experimentos/INV-005/evidencias/INV005-MICRO-20261229-001/README.md)) | Ejecutada; 9/9 controles; 0 llamadas LLM | No mide desempeño de prompts/modelos ni sustituye benchmark |
+| P0 | INV-005 | [Sensibilidad léxica y de límite de documentos](../experimentos/INV-005/evidencias/INV005-SENS-20261229-001/README.md) | Ejecutada: 7 configuraciones, 4/4 controles, 0 llamadas LLM | Negativos y script registrados; revisión exploratoria, no benchmark LLM |
 | P1 | INV-005 | Construir corpus bancario sintético, gold labels y compiler de contexto; congelar protocolo | Pendiente | Fixtures y controles deterministas versionados, sin LLM pagado ni acceso bancario real |
 | P1 | INV-005 | Benchmark factorial 2 × 2 bancario (24 tareas × 4 variantes × 3 repeticiones; 288 solicitudes propuestas por modelo) | Propuesto; sin ejecución | Presupuesto y modelo aprobados, inputs versionados, resultados y límites registrados |
 | P2 | INV-005 | Evaluar extensiones de memoria, compresión, optimización de prompts y contextos en agentes dinámicos | Pendiente | Diseño separado, controles y evidencia reproducible |
+| P2 | INV-005 | [Post «El prompt estaba bien. Los cargos no llegaron»](../articulos/INV-005-el-prompt-estaba-bien/post-linkedin.md) | Borrador en revisión | Corregir lámina 8, precisar condiciones de fuentes, verificar unidad McMillan y enlace real |
 | P2 | INV-005 | Artículo: «El mejor prompt no salva al peor contexto» | Pendiente | Conclusiones revisadas, sin confundir hipótesis con resultados |
 
 ## Radar de innovación y tendencias
