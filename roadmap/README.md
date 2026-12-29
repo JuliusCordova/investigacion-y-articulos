@@ -33,8 +33,9 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P2 | INV-004 | Post «El agente se apagó. Su acceso, no.» | Borrador en revisión | Validación final del carrusel y enlace real de publicación |
 | P2 | INV-004 | Post del video «La segunda pregunta» | Borrador en revisión | Validación editorial y enlace real de publicación |
 | P0 | INV-005 | Estado del arte y delimitación Prompt Engineering / Context Engineering | Registrado | [Investigación](../investigaciones/agentic-ai/INV-005-prompt-context-engineering/README.md) y referencias trazables |
-| P1 | INV-005 | Construir corpus sintético, gold labels y compiler de contexto; congelar protocolo | Pendiente | Fixtures y controles deterministas versionados, sin LLM pagado |
-| P1 | INV-005 | Benchmark factorial 2 × 2 (24 tareas × 4 variantes × 3 repeticiones; 288 solicitudes propuestas por modelo) | Propuesto; sin ejecución | Presupuesto y modelo aprobados, inputs versionados, resultados y límites registrados |
+| P0 | INV-005 | [Caso bancario aplicado: investigación de reclamos por cargos de tarjeta](../investigaciones/agentic-ai/INV-005-prompt-context-engineering/caso-bancario-reclamos-tarjeta.md) y 24 escenarios candidatos | Documentado; no ejecutado | Caso sintético, límites, datos y política ficticia, protocolo v0.2 |
+| P1 | INV-005 | Construir corpus bancario sintético, gold labels y compiler de contexto; congelar protocolo | Pendiente | Fixtures y controles deterministas versionados, sin LLM pagado ni acceso bancario real |
+| P1 | INV-005 | Benchmark factorial 2 × 2 bancario (24 tareas × 4 variantes × 3 repeticiones; 288 solicitudes propuestas por modelo) | Propuesto; sin ejecución | Presupuesto y modelo aprobados, inputs versionados, resultados y límites registrados |
 | P2 | INV-005 | Evaluar extensiones de memoria, compresión, optimización de prompts y contextos en agentes dinámicos | Pendiente | Diseño separado, controles y evidencia reproducible |
 | P2 | INV-005 | Artículo: «El mejor prompt no salva al peor contexto» | Pendiente | Conclusiones revisadas, sin confundir hipótesis con resultados |
 
