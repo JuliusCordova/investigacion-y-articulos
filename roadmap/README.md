@@ -23,6 +23,7 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P2 | INV-003 | Post «El contexto también vence» | Borrador en revisión | Corrección del carrusel y enlace real antes de marcar publicado |
 | P2 | INV-003 | Post del video «El grafo solo no alcanza» | Borrador en revisión | Validación editorial y enlace real de publicación |
 | P2 | INV-003 | Artículo sobre contexto como activo empresarial | Pendiente | Evidencia y propuesta diferenciadas |
+| P1 | INV-003A | Comparativa Prompt vs Context Engineering (factorial 2 × 2) | Investigación documental; protocolo propuesto | Dataset/oráculo congelados; evidencia de efectos e interacción antes de publicar resultados |
 | P0 | INV-004 | Estado del arte de AI Agent Identity, señales y arquitectura conceptual | Registrado | Fuentes, alcance, madurez y límites trazables |
 | P1 | INV-004 | Modelo de amenaza, contrato y ciclo de identidad efímera | Documentado (v0.2) | Invariantes, boundaries de confianza, autorización y retiro verificable |
 | P1 | INV-004 | Microbenchmark local A0/A/B/C (24 fixtures, 288 corridas) | Ejecutado en modelo simulado | Evidencia de efectos y cierre simulado; sin certificación de identidad |
