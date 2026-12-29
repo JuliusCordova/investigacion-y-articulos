@@ -1,0 +1,68 @@
+{
+  "run_id": "INV005-SENS-20261229-001",
+  "utc": "2026-12-29T23:23:48Z",
+  "source_commit": "baaff2315c3687db7b48ce68e9d083f1ac1fa792",
+  "entrypoint": "experimentos/INV-005/microdemo-banca/sensibilidad.py",
+  "base_fixture": "experimentos/INV-005/microdemo-banca/demo.py",
+  "command": "python sensibilidad.py",
+  "python": "3.12.16",
+  "exit_code": 0,
+  "model": null,
+  "llm_calls": 0,
+  "variants": [
+    {
+      "id": "S1_BASE",
+      "selector": "C0",
+      "k": 5,
+      "texto_anadido_a_asientos": null
+    },
+    {
+      "id": "S2_TOP7",
+      "selector": "C0",
+      "k": 7,
+      "texto_anadido_a_asientos": null
+    },
+    {
+      "id": "S3_TOP8",
+      "selector": "C0",
+      "k": 8,
+      "texto_anadido_a_asientos": null
+    },
+    {
+      "id": "S4_ALIAS_SINGULAR",
+      "selector": "C0",
+      "k": 5,
+      "texto_anadido_a_asientos": "cargo"
+    },
+    {
+      "id": "S5_ALIAS_PLURAL",
+      "selector": "C0",
+      "k": 5,
+      "texto_anadido_a_asientos": "cargos"
+    },
+    {
+      "id": "S6_ENRIQUECIDO",
+      "selector": "C0",
+      "k": 5,
+      "texto_anadido_a_asientos": "cargo S/ 180"
+    },
+    {
+      "id": "S7_RELACIONES",
+      "selector": "C1",
+      "k": 5,
+      "texto_anadido_a_asientos": null
+    }
+  ],
+  "controls_passed": 4,
+  "controls_total": 4,
+  "sha256": {
+    "demo_py": "ab1e9015fd0cd35d608b664f6d75a847fc61c2c8d61f34702d2828774d88cf61",
+    "sensibilidad_py": "8c79cdfa21ebf867eeec2abd095f803299780a252244e2df37219bd670a56c3d",
+    "resultado_json": "e93e5cbf0e6e84611f12abf6fcfb37cc4c76435215a8d0626e87027c5e306904"
+  },
+  "scope": "revisión nueva del caso ilustrativo; no se recuperó una ejecución anterior con este ID; exploratoria posterior a inspección del carrusel; caso sintético, no evalúa efectividad generativa",
+  "notes": [
+    "Mismo universo de ocho documentos autorizados, mismo oráculo y consulta. Variantes con k diferente no tienen presupuesto comparable.",
+    "No prueba búsqueda semántica, BM25, embeddings ni reranking. Resultados locales, sin efectos externos. No prueba que C1 generalice."
+  ]
+}
