@@ -2,7 +2,7 @@
 
 **Fecha de inicio:** 2026-12-29 (America/Lima)  
 **Autor/línea:** Julio César Córdova Díaz — Data, AI & Agentic Transformation  
-**Estado:** investigación documental ampliada; protocolo bancario v0.2 propuesto; microdemostración ejecutada; benchmark LLM pendiente.  
+**Estado:** investigación documental ampliada; protocolo bancario v0.2 propuesto; microdemostración y sensibilidad ejecutadas; carrusel en revisión; benchmark LLM pendiente.  
 **Antecedentes:** artículo propio «Prompt Engineering fue el inicio. Context Engineering puede definir quién escala la IA de verdad» (4-sep-2026); [INV-003 AI Context Platforms](../INV-003-ai-context-platforms/README.md); [subestudio INV-003A](../INV-003-ai-context-platforms/prompt-vs-context-engineering.md), cuyo diseño se formaliza aquí sin eliminar su registro histórico.
 
 ## 1. Resumen ejecutivo
@@ -87,3 +87,7 @@ Cuatro variantes factoriales; 24 escenarios candidatos exclusivamente bancarios 
 5. Síntesis y artículo: «El mejor prompt no salva al peor contexto: lo que un reclamo bancario nos enseña sobre agentes de IA».
 
 [Protocolo experimental](../../../experimentos/INV-005/protocolo.md) · [Registro de evidencias](../../../experimentos/INV-005/evidencias/README.md). **Microdemostración:** [INV005-MICRO-20261229-001](../../../experimentos/INV-005/evidencias/INV005-MICRO-20261229-001/README.md) ejecutada offline con nueve controles aprobados; C0 no recuperó evidencia suficiente, C1 sí en un único fixture. No se evaluó la capacidad generativa de I0/I1. No hay pruebas LLM ni infraestructura desplegada. No se asume una recomendación universal ni un ganador.
+
+## 8. Sensibilidad y transferencia editorial (29-dic-2026)
+
+La [prueba exploratoria INV005-SENS-20261229-001](../../../experimentos/INV-005/evidencias/INV005-SENS-20261229-001/README.md) reproduce los conteos de coincidencia y el barrido k. C0 top 7 recupera ambos asientos pero no el snapshot de reversos; top 8 es suficiente en este fixture. Añadir literalmente cargo/cargos no recupera asientos con k=5; enriquecer con «cargo S/ 180» recupera uno pero desplaza la política vigente. C1 mantiene suficiencia con cinco documentos. Esto no evalúa búsqueda semántica, modelos o eficacia de prompting. Se conservan resultados negativos y el código. [Borrador del post y revisión editorial del carrusel «El prompt estaba bien. Los cargos no llegaron»](../../../articulos/INV-005-el-prompt-estaba-bien/post-linkedin.md); no publicado, PDF pendiente de ajustes.
