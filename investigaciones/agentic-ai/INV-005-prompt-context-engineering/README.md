@@ -2,7 +2,7 @@
 
 **Fecha de inicio:** 2026-12-29 (America/Lima)  
 **Autor/línea:** Julio César Córdova Díaz — Data, AI & Agentic Transformation  
-**Estado:** investigación documental ampliada; protocolo bancario v0.2 propuesto; sin pruebas ejecutadas.  
+**Estado:** investigación documental ampliada; protocolo bancario v0.2 propuesto; microdemostración ejecutada; benchmark LLM pendiente.  
 **Antecedentes:** artículo propio «Prompt Engineering fue el inicio. Context Engineering puede definir quién escala la IA de verdad» (4-sep-2026); [INV-003 AI Context Platforms](../INV-003-ai-context-platforms/README.md); [subestudio INV-003A](../INV-003-ai-context-platforms/prompt-vs-context-engineering.md), cuyo diseño se formaliza aquí sin eliminar su registro histórico.
 
 ## 1. Resumen ejecutivo
@@ -86,4 +86,4 @@ Cuatro variantes factoriales; 24 escenarios candidatos exclusivamente bancarios 
 4. Comparar optimización manual de prompts y un optimizador (DSPy/GEPA) con conjunto de desarrollo y evaluación separados, trazabilidad de cambios y presupuesto aprobado.
 5. Síntesis y artículo: «El mejor prompt no salva al peor contexto: lo que un reclamo bancario nos enseña sobre agentes de IA».
 
-[Protocolo experimental](../../../experimentos/INV-005/protocolo.md) · [Registro de evidencias](../../../experimentos/INV-005/evidencias/README.md). No hay pruebas propias ni infraestructura desplegada. No se asume una recomendación universal ni un ganador.
+[Protocolo experimental](../../../experimentos/INV-005/protocolo.md) · [Registro de evidencias](../../../experimentos/INV-005/evidencias/README.md). **Microdemostración:** [INV005-MICRO-20261229-001](../../../experimentos/INV-005/evidencias/INV005-MICRO-20261229-001/README.md) ejecutada offline con nueve controles aprobados; C0 no recuperó evidencia suficiente, C1 sí en un único fixture. No se evaluó la capacidad generativa de I0/I1. No hay pruebas LLM ni infraestructura desplegada. No se asume una recomendación universal ni un ganador.
