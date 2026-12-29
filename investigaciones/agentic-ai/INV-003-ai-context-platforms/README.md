@@ -188,3 +188,8 @@ Métricas nuevas: exactitud de versión aplicable; exactitud de fecha efectiva; 
 ### 11.5 Estado y vínculo editorial
 
 La investigación queda ampliada y el borrador de LinkedIn registrado para revisión, no publicado. Los resultados externos se distinguen explícitamente de los casos sintéticos y las hipótesis. No se ejecutaron pruebas propias, no se modificó el PDF y no se publicaron datos confidenciales. Próximo paso: corregir la lámina 13 y fijar revisiones bibliográficas; congelar los 20 casos y sus gold labels antes del piloto.
+
+
+## Subestudio comparativo (2026-12-29)
+
+[INV-003A — Prompt Engineering y Context Engineering](prompt-vs-context-engineering.md): investigación documental y diseño factorial 2 × 2 para aislar instrucciones y ensamblado de información; protocolo propuesto, no ejecutado.
