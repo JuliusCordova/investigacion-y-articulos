@@ -1,9 +1,10 @@
 # INV-005 — Evidencias y resultados
 
-**Corte:** 2026-12-29. **Estado: SIN EJECUCIONES.** Documento de investigación y [protocolo v0.1](../protocolo.md) registrados. Corpus/oráculo y harness pendientes. No hubo llamadas a LLM ni despliegues.
+**Corte:** 2026-12-29. **Estado: SIN EJECUCIONES.** Documento de investigación y [protocolo bancario v0.2](../protocolo.md) registrados. Corpus/oráculo y harness pendientes. No hubo llamadas a LLM ni despliegues.
 
 | Fecha | Run | Estado |
 |---|---|---|
-| 2026-12-29 | — | Apertura de línea y protocolo propuesto |
+| 2026-12-29 | — | Apertura de línea y protocolo v0.1 propuesto |
+| 2026-12-29 | — | Revisión v0.2: caso bancario sintético y 24 escenarios candidatos; sin ejecución |
 
 Cada futuro run tendrá directorio propio: manifest.json (commit, UTC, versión de prompts/compilers, fixture hash, configuración, semilla y alcance); resultados brutos sanitizados; métricas por tarea/configuración y análisis; errores/desviaciones; pruebas de autorización y de trazabilidad. Conservar negativos y artefactos exactos; no inventar evidencia. No publicar PII, credenciales, datos de clientes ni razonamiento privado. Diferenciar simulación de compiler, ejecución de modelo y prueba comercial.
