@@ -41,6 +41,11 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P2 | INV-005 | Evaluar extensiones de memoria, compresión, optimización de prompts y contextos en agentes dinámicos | Pendiente | Diseño separado, controles y evidencia reproducible |
 | P2 | INV-005 | [Post «El prompt estaba bien. Los cargos no llegaron»](../articulos/INV-005-el-prompt-estaba-bien/post-linkedin.md) | Borrador en revisión | Corregir lámina 8, precisar condiciones de fuentes, verificar unidad McMillan y enlace real |
 | P2 | INV-005 | Artículo: «El mejor prompt no salva al peor contexto» | Pendiente | Conclusiones revisadas, sin confundir hipótesis con resultados |
+| P0 | INV-006 | [Estado del arte GPU-native, CORNDEX/SQream y candidatos](../investigaciones/agentic-ai/INV-006-gpu-native-agentic-data-platforms/README.md) | Registrado; revisión de madurez pendiente | Fuentes públicas, hipótesis y límites; aclarar continuidad, SILK y benchmark |
+| P0 | INV-006 | [Caso bancario sintético](../investigaciones/agentic-ai/INV-006-gpu-native-agentic-data-platforms/caso-bancario-fraude.md) y [protocolo v0.1](../experimentos/INV-006/protocolo.md) | Propuesto; no ejecutado | Diseño y criterios revisados, versiones y fixture congelados |
+| P1 | INV-006 | Generador, oráculo y baseline CPU offline | Pendiente | Datos sintéticos, consultas y evidencia reproducible; sin servicios pagados |
+| P1 | INV-006 | Comparar GPU desacoplado vs integrado (RAPIDS y candidato comercial) | Pendiente | Hardware y licencia autorizados, equivalencia, medición de transferencia y tiempo, exactitud, pruebas de gobierno |
+| P2 | INV-006 | Evaluar SILK heterogéneo y TCO; artículo técnico | Pendiente | Acceso aprobado, protocolo separado, evidencia y limitaciones revisadas |
 
 ## Radar de innovación y tendencias
 
