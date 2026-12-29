@@ -23,7 +23,7 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P2 | INV-003 | Post «El contexto también vence» | Borrador en revisión | Corrección del carrusel y enlace real antes de marcar publicado |
 | P2 | INV-003 | Post del video «El grafo solo no alcanza» | Borrador en revisión | Validación editorial y enlace real de publicación |
 | P2 | INV-003 | Artículo sobre contexto como activo empresarial | Pendiente | Evidencia y propuesta diferenciadas |
-| P1 | INV-003A | Comparativa Prompt vs Context Engineering (factorial 2 × 2) | Investigación documental; protocolo propuesto | Dataset/oráculo congelados; evidencia de efectos e interacción antes de publicar resultados |
+| P1 | INV-003A | Comparativa Prompt vs Context Engineering (antecedente de INV-005) | Transferida a INV-005 el 2026-12-29; antecedente conservado | Seguimiento experimental y editorial bajo INV-005 |
 | P0 | INV-004 | Estado del arte de AI Agent Identity, señales y arquitectura conceptual | Registrado | Fuentes, alcance, madurez y límites trazables |
 | P1 | INV-004 | Modelo de amenaza, contrato y ciclo de identidad efímera | Documentado (v0.2) | Invariantes, boundaries de confianza, autorización y retiro verificable |
 | P1 | INV-004 | Microbenchmark local A0/A/B/C (24 fixtures, 288 corridas) | Ejecutado en modelo simulado | Evidencia de efectos y cierre simulado; sin certificación de identidad |
@@ -32,12 +32,17 @@ Corte 2026-12-22. Prioridades iniciales propuestas, no compromisos de calendario
 | P2 | INV-004 | Artículo «Tu agente tiene contrato, pero ¿tiene identidad?» | Pendiente | Revisión técnica, resultados externos y propios claramente separados |
 | P2 | INV-004 | Post «El agente se apagó. Su acceso, no.» | Borrador en revisión | Validación final del carrusel y enlace real de publicación |
 | P2 | INV-004 | Post del video «La segunda pregunta» | Borrador en revisión | Validación editorial y enlace real de publicación |
+| P0 | INV-005 | Estado del arte y delimitación Prompt Engineering / Context Engineering | Registrado | [Investigación](../investigaciones/agentic-ai/INV-005-prompt-context-engineering/README.md) y referencias trazables |
+| P1 | INV-005 | Construir corpus sintético, gold labels y compiler de contexto; congelar protocolo | Pendiente | Fixtures y controles deterministas versionados, sin LLM pagado |
+| P1 | INV-005 | Benchmark factorial 2 × 2 (24 tareas × 4 variantes × 3 repeticiones; 288 solicitudes propuestas por modelo) | Propuesto; sin ejecución | Presupuesto y modelo aprobados, inputs versionados, resultados y límites registrados |
+| P2 | INV-005 | Evaluar extensiones de memoria, compresión, optimización de prompts y contextos en agentes dinámicos | Pendiente | Diseño separado, controles y evidencia reproducible |
+| P2 | INV-005 | Artículo: «El mejor prompt no salva al peor contexto» | Pendiente | Conclusiones revisadas, sin confundir hipótesis con resultados |
 
 ## Radar de innovación y tendencias
 
 - [Radar 2027 — corte 2026-12-22](radar-2027-2026-12-22.md): RSI y gobierno de mejoras, AI Context Platforms, AI Agent Identity, Disposable Applications, World Models y modelos cuantitativos. Ideas candidatas y fuentes; sin experimentos ejecutados.
 
 ## Líneas futuras (ideas, sin ID definitivo)
-Context engineering y Skills; Agent Contracts y PROXI; Agentic TRiSM; Agentic FinOps; data products para agentes; interoperabilidad MCP/A2A.
+Skills y composición del contexto (extensión potencial de INV-005); Agent Contracts y PROXI; Agentic TRiSM; Agentic FinOps; data products para agentes; interoperabilidad MCP/A2A.
 
 No realizar pruebas con datos de clientes o infraestructura pagada sin aprobación explícita para esa ejecución.
