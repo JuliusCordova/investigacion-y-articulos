@@ -193,3 +193,7 @@ La investigación queda ampliada y el borrador de LinkedIn registrado para revis
 ## Subestudio comparativo (2026-12-29)
 
 [INV-003A — Prompt Engineering y Context Engineering](prompt-vs-context-engineering.md): investigación documental y diseño factorial 2 × 2 para aislar instrucciones y ensamblado de información; protocolo propuesto, no ejecutado.
+
+## Línea relacionada — INV-005 (2026-12-29)
+
+La comparación de Prompt Engineering y Context Engineering, iniciada como [INV-003A](prompt-vs-context-engineering.md), se formaliza en [INV-005](../INV-005-prompt-context-engineering/README.md) para aislar efectos de las instrucciones, del ensamblado del contexto y su interacción. INV-003 mantiene el foco en plataformas de contexto y gobierno del conocimiento; INV-005 mantiene la comparación de disciplinas y su protocolo factorial. El antecedente se conserva; no hay ejecución experimental aún.
