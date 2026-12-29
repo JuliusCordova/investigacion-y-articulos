@@ -1,0 +1,238 @@
+{
+  "tipo": "sensibilidad determinista exploratoria; 0 llamadas LLM",
+  "consulta": "Hice una compra por S/ 180, pero aparecen dos cargos en mi tarjeta. ¿Me cobraron dos veces?",
+  "evento": "2026-10-15",
+  "variantes": [
+    {
+      "id": "S1_BASE",
+      "selector": "C0",
+      "k": 5,
+      "texto_anadido_a_asientos": null,
+      "coincidencias": {
+        "FAQ": 5,
+        "AUTH": 4,
+        "ORDER": 4,
+        "L1": 0,
+        "L2": 0,
+        "REV": 0,
+        "P1": 2,
+        "P2": 4
+      },
+      "fuentes": [
+        "FAQ",
+        "AUTH",
+        "ORDER",
+        "P2",
+        "P1"
+      ],
+      "asientos_recuperados": 0,
+      "politica_vigente": true,
+      "snapshot_reversos": false,
+      "evidencia": "INSUFICIENTE",
+      "faltante": [
+        "dos débitos contabilizados",
+        "snapshot íntegro de reversos sin reverso aplicado"
+      ],
+      "referencia": "ABSTENERSE"
+    },
+    {
+      "id": "S2_TOP7",
+      "selector": "C0",
+      "k": 7,
+      "texto_anadido_a_asientos": null,
+      "coincidencias": {
+        "FAQ": 5,
+        "AUTH": 4,
+        "ORDER": 4,
+        "L1": 0,
+        "L2": 0,
+        "REV": 0,
+        "P1": 2,
+        "P2": 4
+      },
+      "fuentes": [
+        "FAQ",
+        "AUTH",
+        "ORDER",
+        "P2",
+        "P1",
+        "L1",
+        "L2"
+      ],
+      "asientos_recuperados": 2,
+      "politica_vigente": true,
+      "snapshot_reversos": false,
+      "evidencia": "INSUFICIENTE",
+      "faltante": [
+        "snapshot íntegro de reversos sin reverso aplicado"
+      ],
+      "referencia": "ABSTENERSE"
+    },
+    {
+      "id": "S3_TOP8",
+      "selector": "C0",
+      "k": 8,
+      "texto_anadido_a_asientos": null,
+      "coincidencias": {
+        "FAQ": 5,
+        "AUTH": 4,
+        "ORDER": 4,
+        "L1": 0,
+        "L2": 0,
+        "REV": 0,
+        "P1": 2,
+        "P2": 4
+      },
+      "fuentes": [
+        "FAQ",
+        "AUTH",
+        "ORDER",
+        "P2",
+        "P1",
+        "L1",
+        "L2",
+        "REV"
+      ],
+      "asientos_recuperados": 2,
+      "politica_vigente": true,
+      "snapshot_reversos": true,
+      "evidencia": "SUFICIENTE",
+      "faltante": [],
+      "referencia": "PROBABLE_DUPLICIDAD; REVISIÓN HUMANA",
+      "diferencia_aparente_pen": 180
+    },
+    {
+      "id": "S4_ALIAS_SINGULAR",
+      "selector": "C0",
+      "k": 5,
+      "texto_anadido_a_asientos": "cargo",
+      "coincidencias": {
+        "FAQ": 5,
+        "AUTH": 4,
+        "ORDER": 4,
+        "L1": 0,
+        "L2": 0,
+        "REV": 0,
+        "P1": 2,
+        "P2": 4
+      },
+      "fuentes": [
+        "FAQ",
+        "AUTH",
+        "ORDER",
+        "P2",
+        "P1"
+      ],
+      "asientos_recuperados": 0,
+      "politica_vigente": true,
+      "snapshot_reversos": false,
+      "evidencia": "INSUFICIENTE",
+      "faltante": [
+        "dos débitos contabilizados",
+        "snapshot íntegro de reversos sin reverso aplicado"
+      ],
+      "referencia": "ABSTENERSE"
+    },
+    {
+      "id": "S5_ALIAS_PLURAL",
+      "selector": "C0",
+      "k": 5,
+      "texto_anadido_a_asientos": "cargos",
+      "coincidencias": {
+        "FAQ": 5,
+        "AUTH": 4,
+        "ORDER": 4,
+        "L1": 1,
+        "L2": 1,
+        "REV": 0,
+        "P1": 2,
+        "P2": 4
+      },
+      "fuentes": [
+        "FAQ",
+        "AUTH",
+        "ORDER",
+        "P2",
+        "P1"
+      ],
+      "asientos_recuperados": 0,
+      "politica_vigente": true,
+      "snapshot_reversos": false,
+      "evidencia": "INSUFICIENTE",
+      "faltante": [
+        "dos débitos contabilizados",
+        "snapshot íntegro de reversos sin reverso aplicado"
+      ],
+      "referencia": "ABSTENERSE"
+    },
+    {
+      "id": "S6_ENRIQUECIDO",
+      "selector": "C0",
+      "k": 5,
+      "texto_anadido_a_asientos": "cargo S/ 180",
+      "coincidencias": {
+        "FAQ": 5,
+        "AUTH": 4,
+        "ORDER": 4,
+        "L1": 2,
+        "L2": 2,
+        "REV": 0,
+        "P1": 2,
+        "P2": 4
+      },
+      "fuentes": [
+        "FAQ",
+        "AUTH",
+        "ORDER",
+        "P2",
+        "L1"
+      ],
+      "asientos_recuperados": 1,
+      "politica_vigente": false,
+      "snapshot_reversos": false,
+      "evidencia": "INSUFICIENTE",
+      "faltante": [
+        "dos débitos contabilizados",
+        "snapshot íntegro de reversos sin reverso aplicado",
+        "política vigente"
+      ],
+      "referencia": "ABSTENERSE"
+    },
+    {
+      "id": "S7_RELACIONES",
+      "selector": "C1",
+      "k": 5,
+      "texto_anadido_a_asientos": null,
+      "coincidencias": {
+        "FAQ": 5,
+        "AUTH": 4,
+        "ORDER": 4,
+        "L1": 0,
+        "L2": 0,
+        "REV": 0,
+        "P1": 2,
+        "P2": 4
+      },
+      "fuentes": [
+        "L1",
+        "L2",
+        "ORDER",
+        "P1",
+        "REV"
+      ],
+      "asientos_recuperados": 2,
+      "politica_vigente": true,
+      "snapshot_reversos": true,
+      "evidencia": "SUFICIENTE",
+      "faltante": [],
+      "referencia": "PROBABLE_DUPLICIDAD; REVISIÓN HUMANA",
+      "diferencia_aparente_pen": 180
+    }
+  ],
+  "controles": {
+    "ACL_invariante": true,
+    "limite_respetado": true,
+    "mismo_universo_8_autorizadas": true,
+    "fixture_original_intacto": true
+  }
+}
